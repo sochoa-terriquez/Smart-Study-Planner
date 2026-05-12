@@ -1,0 +1,1 @@
+This project uses Python to create a Smart Study Planner app. The program allows students to enter tasks, calculate urgency and stress levels, organize priorities, and receive study recommendations through a graphical user interface.  Language used: Python Libraries used: tkinter
